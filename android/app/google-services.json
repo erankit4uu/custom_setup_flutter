@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "641396194379",
+    "project_id": "local-marketplace-c66f8",
+    "storage_bucket": "local-marketplace-c66f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641396194379:android:1ffa325dca48f9df1da1ce",
+        "android_client_info": {
+          "package_name": "com.AppsInDevelopers.localBiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTIz2YAY7eaAmWG0uNiDJhkBJMEk1uGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641396194379:android:66c77918946601151da1ce",
+        "android_client_info": {
+          "package_name": "com.AppsInDevelopers.localbiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTIz2YAY7eaAmWG0uNiDJhkBJMEk1uGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641396194379:android:0ee9cd874d5a01c31da1ce",
+        "android_client_info": {
+          "package_name": "com.appsInDevelopers.april"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTIz2YAY7eaAmWG0uNiDJhkBJMEk1uGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641396194379:android:0492c26334b23d4d1da1ce",
+        "android_client_info": {
+          "package_name": "com.appsInDevelopers.local_sphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTIz2YAY7eaAmWG0uNiDJhkBJMEk1uGNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
